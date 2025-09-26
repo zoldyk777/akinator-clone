@@ -1,0 +1,54 @@
+{
+    "questions": [
+        "Is the character real?",
+        "Is the character male?",
+        "Is the character from a TV series?",
+        "Is the character from a movie?",
+        "Is the character from a video game?",
+        "Is the character animated?",
+        "Is the character from a book?",
+        "Is the character a superhero?",
+        "Is the character older than 30?",
+        "Is the character known for comedy?",
+        "Is the character a singer?",
+        "Is the character from India?",
+        "Is the character a historical figure?",
+        "Is the character from the Harry Potter universe?",
+        "Is the character from Marvel?",
+        "Is the character from DC?",
+        "Is the character an athlete?",
+        "Is the character still alive?",
+        "Is the character from anime?"
+    ],
+    "characters": [{
+            "name": "Sherlock Holmes",
+            "answers": ["no", "male", "no", "yes", "no", "no", "yes", "no", "yes", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no"],
+            "image": "https://media.gettyimages.com/id/1480022986/vector/detective-with-magnifying-glass-following-footprints.webp?s=2048x2048&w=gi&k=20&c=jU_twmWqIGtBviFMHa6YCzT4YTma0UfeNJ2D1OXnMw8="
+        },
+        {
+            "name": "Mario",
+            "answers": ["no", "male", "no", "no", "yes", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no"],
+            "image": "https://www.google.com/imgres?q=Mario&imgurl=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F5926c126af95806129f50868%2F3%3A2%2Fw_2560%252Cc_limit%2FSuperMarioRunTA.jpg&imgrefurl=https%3A%2F%2Fwww.wired.com%2F2016%2F09%2Fnintendo-mario-iphone-stock%2F&docid=v_x14BjD1TgG5M&tbnid=Jt8NoqfSqXok1M&vet=12ahUKEwip17_gsfSPAxUFR2wGHRXZHoMQM3oECB4QAA..i&w=1334&h=889&hcb=2&ved=2ahUKEwip17_gsfSPAxUFR2wGHRXZHoMQM3oECB4QAA"
+        },
+        {
+            "name": "Homer Simpson",
+            "answers": ["no", "male", "yes", "no", "no", "yes", "no", "no", "yes", "yes", "no", "no", "no", "no", "no", "no", "no", "yes", "no"],
+            "image": "https://www.onthisday.com/images/people/homer-simpson.jpg?w=360"
+        },
+        {
+            "name": "Naruto Uzumaki",
+            "answers": ["no", "male", "yes", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "no", "yes"],
+            "image": "https://www.xtrafondos.com/wallpapers/naruto-uzumaki-mano-elevada-baryon-mode-8737.jpg"
+        },
+        {
+            "name": "Iron Man",
+            "answers": ["no", "male", "yes", "yes", "no", "no", "no", "yes", "yes", "no", "no", "no", "no", "no", "yes", "no", "no", "no", "no"],
+            "image": "https://sketchok.com/images/articles/02-comics/002-superheroes/132/16.jpg"
+        },
+        {
+            "name": "Mahatma Gandhi",
+            "answers": ["yes", "male", "no", "no", "no", "no", "no", "no", "yes", "no", "no", "yes", "yes", "no", "no", "no", "no", "no", "no"],
+            "image": "https://blogcdn.aakash.ac.in/wordpress_media/2024/08/Mahatma-Gandhi.jpg"
+        }
+    ]
+}
